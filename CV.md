@@ -31,8 +31,9 @@ A voice-to-CRM system designed to capture qualified callback preferences while p
 - Separated contact matching from permission to write names. The workflow omits both name fields when structured identity evidence is insufficient, allowing otherwise eligible follow-up to continue.
 - Required exact CRM matching for the update path and an acknowledged contact write before associating the callback note. The review edition models the Langfuse decision-trace route with a mock sink.
 - The portfolio edition includes a 24-node n8n workflow, JavaScript and an executable replay. **133 offline tests passed** across core, follow-up, replay, graph and network checks.
+- Produced the demonstration with AI-assisted narration and a versioned media workflow.
 
-[Architecture](https://github.com/vanderAI/vapi-voice-crm/blob/main/docs/ARCHITECTURE.md) · [Engineering decisions](https://github.com/vanderAI/vapi-voice-crm/blob/main/docs/ENGINEERING_DECISIONS.md) · [Testing](https://github.com/vanderAI/vapi-voice-crm/blob/main/docs/TESTING.md)
+[Architecture](https://github.com/vanderAI/vapi-voice-crm/blob/main/docs/ARCHITECTURE.md) · [Engineering decisions](https://github.com/vanderAI/vapi-voice-crm/blob/main/docs/ENGINEERING_DECISIONS.md) · [Testing](https://github.com/vanderAI/vapi-voice-crm/blob/main/docs/TESTING.md) · [Video demo](https://github.com/vanderAI/vapi-voice-crm#video-demonstration)
 
 ## Selected projects
 

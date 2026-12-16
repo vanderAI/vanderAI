@@ -12,7 +12,7 @@ Capture a qualified callback preference from a voice enquiry and associate a Hub
 
 I directed the design, AI-assisted implementation and testing of the Vapi, n8n, Redis and HubSpot workflow. The replay shows how it omits unverified names, blocks repeat processing for the same call ID within the simulated lock window, and waits for contact acknowledgement before creating a note. **133 offline tests passed** with mock providers.
 
-[Run the offline replay](https://github.com/vanderAI/vapi-voice-crm#run-the-offline-replay) · [Engineering decisions](https://github.com/vanderAI/vapi-voice-crm/blob/main/docs/ENGINEERING_DECISIONS.md) · [Tests](https://github.com/vanderAI/vapi-voice-crm/blob/main/docs/TESTING.md)
+[Video demo (2:51)](https://github.com/vanderAI/vapi-voice-crm#video-demonstration) · [Run the offline replay](https://github.com/vanderAI/vapi-voice-crm#run-the-offline-replay) · [Engineering decisions](https://github.com/vanderAI/vapi-voice-crm/blob/main/docs/ENGINEERING_DECISIONS.md) · [Tests](https://github.com/vanderAI/vapi-voice-crm/blob/main/docs/TESTING.md)
 
 ## Selected projects
 
